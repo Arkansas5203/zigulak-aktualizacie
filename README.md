@@ -3,4 +3,4 @@
 Tu sú zašifrované aktualizácie hry. Hra si ich stiahne sama cez tlačidlo **Aktualizovať hru** v hlavnom menu.
 Súbory netreba sťahovať ručne.
 
-Aktuálna verzia: 12.5
+Aktuálna verzia: 12.6
